@@ -1,67 +1,37 @@
 # Project JARVIS
 
-An embodied AI personal assistant that bridges
-artificial intelligence, robotics, and embedded systems.
+An embodied AI assistant that brings artificial intelligence beyond the screen and into the physical world.
 
 ## Overview
 
-Project JARVIS is a desktop robotic companion designed
-to interact with its environment through physical
-movement, computer vision, and natural language.
+I've always been fascinated by the intersection of software, electronics, and robotics. Project JARVIS is my attempt to build a personal AI assistant that doesn't just respond to commands, but physically interacts with its environment.
 
-This project explores the intersection of hardware
-and software by developing an intelligent assistant
-from the ground up.
+The system is being developed around a modular architecture that combines embedded hardware, computer vision, natural language processing, and autonomous robotic behavior.
 
-## Planned Features
+The long-term goal is to create a standalone desktop companion capable of recognizing its surroundings, expressing personality through physical movement, and assisting with everyday tasks.
 
-- [ ] Real-time face tracking
-- [ ] Pan-tilt robotic head
+## Core Features
+
+- [x] Embedded servo motor control
+- [ ] Bidirectional hardware communication
+- [ ] Real-time facial detection and tracking
+- [ ] Expressive robotic movement
 - [ ] Animated facial expressions
-- [ ] Voice recognition and synthesis
-- [ ] LLM-powered conversations
-- [ ] Persistent memory
-- [ ] Calendar and productivity integrations
-- [ ] Autonomous behavior
+- [ ] Natural language interaction
+- [ ] Contextual memory
+- [ ] Personal productivity integrations
+- [ ] Standalone hardware deployment
 
-## Hardware
+## Technology Stack
 
-- Arduino Mega 2560
-- SG90 servo motor
-- ELEGOO starter kit components
-- USB serial interface
+**Hardware:** Arduino Mega 2560, SG90 servo motor
 
-## Tech Stack
+**Software:** Python, Arduino C++
 
-- Arduino C++
-- Python
-- PySerial (planned)
-- OpenCV (planned)
-- LLM integration (planned)
-- SQLite (planned)
+**Planned Integrations:** OpenCV, PySerial, LLM APIs, SQLite
 
-## Development Progress
+## Development
 
-| Module | Description             | Status      |
-| ------ | ----------------------- | ----------- |
-| 01     | Hardware initialization | Complete    |
-| 02     | Serial communication    | In progress |
-| 03     | Computer vision         | Planned     |
-| 04     | Robotic movement        | Planned     |
-| 05     | Visual expressions      | Planned     |
-| 06     | Voice interface         | Planned     |
-| 07     | Artificial intelligence | Planned     |
-| 08     | Intelligent behavior    | Planned     |
-| 09     | Personal assistant      | Planned     |
-| 10     | Product design          | Planned     |
+This project is currently under active development, with an emphasis on modularity, hardware reliability, and responsive human-robot interaction.
 
-## Development Log
-
-See [Development Log](docs/development-log.md)
-for technical challenges, experiments, and progress.
-
-## Author
-
-Arnold Zamora
-Electrical and Computer Engineering
-Rutgers University
+Technical experiments, architectural decisions, and development progress are documented in the [Engineering Log](docs/engineering-log.md).

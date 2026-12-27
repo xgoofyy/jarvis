@@ -1,40 +1,15 @@
-# JARVIS Development Log
+# Engineering Log
 
-## Module 01 — Hardware Initialization
+## December 27, 2026 — Initial Hardware Prototype
 
-Date: December 27, 2026
-Status: Complete
+Established the initial hardware foundation using an Arduino Mega 2560 and an SG90 servo motor.
 
-### Objective
+Implemented basic angular positioning and incremental movement to evaluate the feasibility of a motorized robotic head.
 
-Establish basic servo motor control using an
-Arduino Mega 2560.
+### Technical Challenges
 
-### Accomplishments
-
-- Configured the Arduino development environment.
-- Interfaced an SG90 servo with the Arduino Mega.
-- Implemented positional servo control.
-- Implemented gradual servo movement.
-
-### Challenges
-
-Encountered a COM3 serial communication error
-while attempting to upload the initial firmware.
-
-### Resolution
-
-Upload communication was restored.
-Exact root cause not yet confirmed.
-
-### Concepts Learned
-
-- Servo motor control
-- Pulse-width-based position control
-- Embedded C++ programming
-- Hardware troubleshooting
+Encountered serial communication issues during initial firmware deployment through COM3. Communication was subsequently restored, allowing successful firmware deployment and motor testing. The underlying cause remains unconfirmed.
 
 ### Next Steps
 
-Establish bidirectional serial communication
-between Python and the Arduino.
+Develop a bidirectional serial communication interface between the embedded controller and a Python-based application. This will allow higher-level software to dynamically control hardware behavior without requiring firmware changes.
